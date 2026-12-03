@@ -1,0 +1,7 @@
+.DS_Store
+.codegraph/
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
